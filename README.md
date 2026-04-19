@@ -1,5 +1,9 @@
 # wifidiag
 
+## Screenshot
+
+![Screenshot of wifidiag main screen showing real-time WiFi diagnostics. The interface displays ping results, WiFi SSID, signal strength, and other radio details.](screenshot.png)
+
 A real-time WiFi diagnostics tool for Windows that monitors ping latency and logs network timeouts along with WiFi radio information.
 
 ## Features
